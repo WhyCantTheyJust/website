@@ -1,6 +1,7 @@
 +++
 Date = 2026-06-11
-order = 5
+order = 6
+previous = true
 title = "William Sinclair"
 Pronouns = ""
 Twitter = ""

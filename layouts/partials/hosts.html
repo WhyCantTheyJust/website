@@ -1,7 +1,8 @@
+{{- $showPrevious := eq $.Section "previous-hosts" -}}
 <div class = "row">
     <div class = "col-md-12">
     {{ range sort (where .Site.Pages "Type" "host") ".Params.order" }}
-    {{- if ne .Params.hide "true" -}}
+    {{- if and (ne .Params.hide "true") (eq (.Params.previous | default false) $showPrevious) -}}
       {{- if not (in .File.BaseFileName "_index") -}}
         <div class="row person_row">
             <div class="col-md-3">

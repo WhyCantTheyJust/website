@@ -133,7 +133,7 @@
     <div class="row">
       <div class="col-md-12">
         <h3 class="sidebar_headline text-uppercase">
-        {{ if eq (len (where site.RegularPages "Type" "host")) 1 }}
+        {{ if eq (len (where (where site.RegularPages "Type" "host") "Params.previous" "!=" true)) 1 }}
           Host
         {{ else }}
           Hosts
@@ -143,7 +143,7 @@
     <div class="row">
       <div class = "col-md-12">
         <div class="sidebar_content">
-          {{ range where site.RegularPages "Type" "host" }}
+          {{ range where (where site.RegularPages "Type" "host") "Params.previous" "!=" true }}
             <img alt="{{ .Title }}" src="{{ .Params.Thumbnail | absURL }}" class="img-fluid">
             <br />
             {{ .Title }}

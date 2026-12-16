@@ -1,6 +1,7 @@
 +++
 Date = 2026-06-11
-order = 2
+order = 7
+previous = true
 title = "Glenn Davidson"
 Pronouns = ""
 Twitter = ""
