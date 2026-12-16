@@ -1,5 +1,6 @@
 baseURL = 'https://whycanttheyjust.com.au/'
 locale = 'en-us'
+timeZone = 'Australia/Sydney'
 title = "Why Can't They Just? | Policy 4 People"
 theme = 'castanet'
 pagination.pagerSize = "9"
