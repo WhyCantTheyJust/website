@@ -30,15 +30,15 @@ body {
   border-color: #fff;
 }
 
-/* Links in the white content area: blue and underlined so they are easy to
+/* Links in the white content area: purple (the site colour) and underlined so they are easy to
    spot. Buttons, the subscribe badges, the "up next" box and links that are
    only an icon or a photo keep their own look. */
 .middle_container a:not(.btn, .subscribe_buttons a, .up_next_container a, :has(> i, > img)) {
-  color: #0057b8;
+  color: #652d91;
   text-decoration: underline;
 }
 
 .middle_container a:not(.btn, .subscribe_buttons a, .up_next_container a, :has(> i, > img)):hover {
-  color: #003d82;
+  color: #3d1a59;
   text-decoration: underline;
 }
