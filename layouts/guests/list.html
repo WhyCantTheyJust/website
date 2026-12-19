@@ -33,7 +33,7 @@
       {{- $url := .RelPermalink -}}
       {{- /* First paragraph only, so any quotation below it is left off. */ -}}
       {{- $description := index (split (trim .RawContent "\n ") "\n\n") 0 -}}
-      <div class="row person_row">
+      <div class="row person_row" id="{{ $name }}" style="scroll-margin-top: 80px;">
         <div class="col-md-3">
           <a href="{{ $url }}"><img alt="{{ .Title }}" src="{{ .Params.thumbnail | absURL }}" class="img-fluid rounded-circle" width="250px"></a>
         </div>

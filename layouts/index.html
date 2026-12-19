@@ -29,7 +29,7 @@
         <h3><a href="{{ .Permalink }}" class="row_latest_episode_title">{{ .Title }}</a></h3>
       {{ end }}
       <small>Posted on {{ dateFormat "Monday, Jan 2, 2006" .Date }}</small>
-      <p class="homepage_episode_description">{{ .Description | markdownify }}</p>
+      <p class="homepage_episode_description">{{ partial "linked-description.html" . }}</p>
     </div>
   </div>
   {{ end }}

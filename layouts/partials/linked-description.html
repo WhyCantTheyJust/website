@@ -1,0 +1,27 @@
+{{- /*
+  An episode's Description with the first mention of each host and guest
+  linked. Guests link to their entry on the Guests page, hosts to their host
+  page. A full name ("David Mason") is matched first, then the first name.
+  Anyone without a page in content/host/ is left as plain text.
+*/ -}}
+{{- $d := .Description -}}
+{{- $guests := .Params.guests | default slice -}}
+{{- $people := slice -}}
+{{- range $guests -}}
+  {{- $people = $people | append (dict "slug" . "url" (printf "guests/#%s" . | relURL)) -}}
+{{- end -}}
+{{- range .Params.hosts | default slice -}}
+  {{- if not (in $guests .) -}}
+    {{- $people = $people | append (dict "slug" . "url" "") -}}
+  {{- end -}}
+{{- end -}}
+{{- range $person := $people -}}
+  {{- with site.GetPage (printf "/host/%s" $person.slug) -}}
+    {{- $url := $person.url | default .RelPermalink -}}
+    {{- $full := printf `\b%s\b` (.Title | strings.TrimSpace) -}}
+    {{- $first := printf `\b%s\b` (index (split .Title " ") 0) -}}
+    {{- $pattern := cond (gt (len (findRE $full $d 1)) 0) $full $first -}}
+    {{- $d = replaceRE $pattern (printf "[${0}](%s)" $url) $d 1 -}}
+  {{- end -}}
+{{- end -}}
+{{- $d | markdownify -}}

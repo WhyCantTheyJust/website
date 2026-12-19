@@ -10,7 +10,7 @@ Description = "Janaline, Luke and Glenn are joined by special guest David Mason 
 episode_image = ""
 explicit = "no"
 author = "Janaline"
-guests = []
+guests = ["david"]
 tags = ["climate", "international law", "foreign policy"]
 draft = false
 +++
