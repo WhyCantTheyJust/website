@@ -10,7 +10,7 @@ Description = "Janaline and Luke are joined by special guest Yassine to talk abo
 episode_image = ""
 explicit = "no"
 author = "Janaline"
-guests = []
+guests = ["yassine"]
 tags = ["social policy", "social cohesion", "youth", "technology"]
 draft = false
 +++

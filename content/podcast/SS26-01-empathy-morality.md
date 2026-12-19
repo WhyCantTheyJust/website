@@ -10,7 +10,7 @@ Description = "Janaline, Yassine and special guest Zari discuss what a moral act
 episode_image = ""
 explicit = "no"
 author = "Janaline"
-guests = []
+guests = ["zari"]
 tags = ["philosophy", "empathy", "morality"]
 draft = false
 +++

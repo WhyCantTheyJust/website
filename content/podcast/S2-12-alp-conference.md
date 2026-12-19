@@ -10,7 +10,7 @@ Description = "Janaline, Luke and Glenn are joined by former co-host William at 
 episode_image = ""
 explicit = "no"
 author = "Janaline"
-guests = []
+guests = ["william"]
 tags = ["policy process", "Australian politics"]
 draft = false
 +++

@@ -10,7 +10,7 @@ Description = "Janaline, Luke and Glenn examine what monetary policy is and what
 episode_image = ""
 explicit = "no"
 author = "Janaline"
-guests = []
+guests = ["david"]
 tags = ["economic policy", "productivity", "inequality"]
 draft = false
 +++
