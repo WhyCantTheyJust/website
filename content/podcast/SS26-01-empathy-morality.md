@@ -3,7 +3,7 @@ date = '2026-12-16'
 episode = "SS26-01"
 slug = "empathy and morality"
 aliases = ["/SS26-01"]
-spotify = "6el8UaUEhJABrRsTZzx3Np"
+spotify = "5x6SeQxVGxURNqh3r2u0ns"
 hosts = ["janaline", "yassine"]
 title = "Is it possible to be moral without empathy - and does it matter?"
 Description = "Janaline, Yassine and special guest Zari discuss what a moral act is and whether it is possible to be moral without empathy. They ask the question of whether it even matters: if an act has a good outcome, then does it matter what the motivation was? And is it possible to act morally and still cause harm? And what even is a good outcome and what is harm? This is the first in our summer series of Philosophy for People - a step back from hard policy analysis to look at some underlying principles, ideas and values that underpin decisions."
@@ -12,7 +12,7 @@ explicit = "no"
 author = "Janaline"
 guests = ["zari"]
 tags = ["philosophy", "empathy", "morality"]
-draft = true
+draft = false
 +++
 
 Please leave a comment, particularly if you have your own "Why can't they just..." question, or email us at `whycanttheyjust@gmail.com`. We'd love to hear from you.
@@ -30,7 +30,7 @@ Courtesy of Do Right Music Inc.
 
 16 December 2026
 
-[link to podcast](https://open.spotify.com/episode/6el8UaUEhJABrRsTZzx3Np?si=6P1urssvQ1SJ0JfBgxJ76g) 
+[link to podcast](https://open.spotify.com/episode/5x6SeQxVGxURNqh3r2u0ns?si=yqi2cSTUQ9259Uh313QFXg) 
 
 **Yassine**<br>
 Welcome to another episode of Why Can't They Just, a podcast about politics, policy, and getting stuff done. I'm Yassine Andrews, a year 12 student.
