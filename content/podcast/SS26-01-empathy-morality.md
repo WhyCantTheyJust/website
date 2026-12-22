@@ -33,330 +33,309 @@ Courtesy of Do Right Music Inc.
 [link to podcast](https://open.spotify.com/episode/5x6SeQxVGxURNqh3r2u0ns?si=yqi2cSTUQ9259Uh313QFXg) 
 
 **Yassine**<br>
-Welcome to another episode of Why Can't They Just, a podcast about politics, policy, and getting stuff done. I'm Yassine Andrews, a year 12 student.
+Welcome to another episode of Why Can't They Just, a podcast about politics, policy, and getting stuff done. I'm Yassine Andrews, a Year 12 student.
 
 **Janaline**<br>
 I'm Janaline Oh, a former diplomat and a climate, environment, and anti-racism activist.
 
 **Yassine**<br>
-For the next few weeks, we are taking a break from hard policy questions to look at some of the philosophical concepts that underpin decision making. Let's call it Philosophy4People.
+For the next few weeks, we are taking a break from hard policy questions to look at some of the philosophical concepts that underpin decision making. Let's call it Philosophy 4 People. 
 
 **Janaline**<br>
-We also have a special guest this episode, Zari Andrews, who's my elder daughter and who's majoring in philosophy and international relations at university. Welcome, Zari.
+We also have a special guest this episode, Zari Andrews, who is also my elder daughter and who is majoring in philosophy and international relations at university. Welcome, Zari. 
 
 **Zari**<br>
-Hi guys, so excited to talk about philosophy.
+Hi, I'm so excited to talk philosophy with you guys. 
 
 **Yassine**<br>
-We are recording this today in Noumea, New Caledonia, taking a moment from our summer holiday to think about what empathy is and whether it is an essential component of morality.
-
-The question is, what is a moral act and is empathy an essential component of it? 
+We are recording this today in Noumea, New Caledonia, taking a moment from our summer holiday to think about what empathy is and whether it is an essential component of morality. The question is, what is a moral act, and is empathy an essential component of it?
 
 **Janaline**<br>
-I think it'd be useful to start with what we think morality and a moral act actually is. I think it's generally accepted that a moral act is one which does good. At the same time, different people have very different conceptions of what constitutes good. 
+I think it'd be useful to start with what we think morality and a moral act actually is. I think it's generally accepted that a moral act is one which does good. 
 
-Some are religiously based, some are based in the idea of making others' lives better, whether people or animals, and some are about making people happy.
+At the same time, different people have very different conceptions of what constitutes good: some are religiously based; some are based in the idea of making others' lives better, whether people or animals; and some are about making people happy.
 
 **Yassine**<br>
-So let's start with the idea that a moral act is one which makes a life better for other people. 
+So let's start with the idea that a moral act is one that makes life better for other people. A consequentialist might say that if the outcome achieves an improvement in other people's lives, then it doesn't really matter whether the person who delivered it had empathy. 
 
-A consequentialist might say that if the outcome achieves an improvement in others' lives, then it doesn't really matter whether the person who delivered it had empathy. Is it possible to commit a moral act without having empathy for the people involved? 
+Is it possible to commit a moral act without having empathy for the people involved? 
 
 **Zari**<br>
-I don't think that it's possible to commit a moral act without having empathy for the people involved because having empathy is what makes the act moral. Because it's possible to commit an act which results in better lives for people, but it doesn't make it moral unless you have empathy for the people involved.
+So just for those of you who aren't philosophy students, consequentialism is a strain of utilitarianism which basically evaluates actions morally based on their consequences rather than intention or anything like that.
+
+I would argue that because empathy is the foundation for morality, it's, like, therefore impossible to separate empathy from morality as a concept. So I suppose in that vein, like, one could not be a true moral agent without a capacity for empathy.
 
 **Janaline**<br>
-So what do you reckon morality is? Like, how do you define morality in that case? If morality is not just delivering a better outcome, is it about intention? Or what makes an act moral then?
+So what do you reckon morality is? Like, how do you define morality in that case? If morality is not just delivering a better outcome, is it about intention or what makes an act moral then?
 
 **Zari**<br>
-Yeah, morality is about intention.
+Yeah, so I think that, I mean, morality fundamentally revolves around, like, the values that govern our behavior with other living beings, and empathy is our inherent tool which allows us to understand others and our impact on them. So if you don't have this understanding, any seemingly moral act we take, even if it's reasoned or you could have other reasons, but yeah, it's just incidental and misguided.
 
 **Janaline**<br>
 So would you say that you can't accidentally commit a moral act?
- 
-**Zari**<br>
-No, no, you definitely can't. 
-
-Because to commit a moral act, you have to be a moral agent, and you need an intrinsic desire to be moral, and you also need to behave in a way that you believe is moral. You have to believe in every single action that you take.
-
-**Janaline**<br>
-So if you really want to be moral, let's say you are aware of a group of people who are suffering from terrible poverty and you have it within your power to buy them a house and turn their lives around and really make a difference to them, but you don't actually care about these people. You actually couldn't give a stuff whether it's those people or some other people, but you want to commit a moral act. You want to do something that is good, but you have no empathy for these people. 
-
-Does that make that act not moral, and why? I guess this is the consequentialist argument. If the outcome is that these people's lives have been turned around, isn't that a good thing?
 
 **Zari**<br>
-No, I mean, maybe it's a good thing, but it's not a moral act because you're not, like, why do you want to help these people then? You just want to do something moral for external reasons. Like, you just want to do something moral because you want to do something moral for some reason. 
+No, it couldn't be an accident because, yeah, it's really about intention and much less about rules acknowledged within the broader public. So, like, some people sort of like to think about morality in terms of societal expectations. 
 
-But I think morality is not about, like, wanting to do good things because you want to be a person who does good things. You want to do good things because you're drawn to do good things and you want to do good things for the people that they help.
+Rules like don't harm others, don't steal, keep your promises, tell the truth are sort of acknowledged within the public as in line with societal morals and they're therefore widely accepted. But empathy is internal. Empathy triggers your conscience, so it means that you behave morally because you have the desire in the moment of the act to help or do good onto another living being. 
+
+So your morals will be rules basically that come from yourself, but they have to come from empathetic reasoning. They have to be grounded in empathy. 
+
+The point is that if these rules come from unemotional reason or social practice, then because that's grounded in something external, there's obviously a chance that those morals change and everything is, like, very relative. Whereas I feel like empathy is very, I can see that you're suffering. If I was in your position, I would not enjoy that, and so I want to make it better.
 
 **Janaline**<br>
-So this is a bit like, if you'll forgive me for quoting from the Bible, there's a bit where Jesus says to his followers, there is this man who ostentatiously goes to the temple and prays very loudly and everybody says, ‘oh, he's such a good man because he's so religious’. And there's this other guy who just quietly does his devotions and doesn't make a fuss of it and nobody really notices him. 
+So if you really want to be moral, let's say you're aware of a group of people who are suffering from, say, terrible poverty, and you have it within your power to buy them a house, turn their lives around, really make a difference to them, but you don't actually care about these people. You actually couldn't give a stuff whether it's those people or some other people, but you want to commit a moral act, you want to do something that's good, but you have no empathy for these particular people. 
 
-And Jesus's view is that the guy who did it with no fuss is more valuable from a religious point of view, like more valuable in the eyes of God than the guy who went to the temple and yelled about it. 
-
-Is that kind of what you're saying? That if you do a moral act because, I don't know, you want to be known as a big philanthropist or you want people to thank you or you just think it'll make you feel good, but you don't really care about the people that are involved, does that then make you the guy who went to the temple and just yelled about stuff but didn't really believe in God even?
+Does that make the action not moral, and why? I guess this is the consequentialist argument. If the outcome is that these people's lives have been turned around, isn't that a good thing?
 
 **Zari**<br>
-Yes, but also it just completely misses the point of morality if you're doing good things not for the sake of other people, because then it's like, well, don't do that, just be selfish then.
+Yeah, I mean, I think the problem with that is that you're not grounded in your impact on these people, so who really decides what is a good outcome, I suppose. Because, you know, you can reason anything really, and obviously in this situation you're not pushing the boundaries of logical reason. But it definitely can become a slippery slope, and I think that if you're calling that a moral act, I mean, it just completely misses the point.
 
 **Janaline**<br>
-Having said that, I do think though that it is worth encouraging good outcomes even if the person who is doing those things is not driven by empathy and maybe you would say that it's not a moral act, but I guess it's about separating the motivation and perhaps the judgment about whether that person is acting in a moral way and the outcome. 
+So this is a little bit like, if you'll forgive me for quoting from the Bible, there's a bit where Jesus says to his followers, there's a man who ostentatiously goes to the temple, prays very loudly, and everyone says: ‘oh, he's such a good man because he's so religious’. And then there's this other guy who just quietly does his devotions, doesn't make a fuss of it, and nobody really notices him. 
 
-So I suppose this comes back to the consequentialist idea that maybe it is actually worth doing stuff even if you're not driven by empathy, even if you're not driven by the purest of motives. So I'm not completely sure I agree that if you're not driven by empathy, if you're not doing something purely for the sake of other people, but you have some sort of selfish motive or you're careless about whether the people who are affected by your actions will actually benefit from them. 
+And Jesus's view is that the guy who did it with no fuss is more valuable from a religious point of view, more valuable in the eyes of God than the guy who went to the temple and yelled about it. 
 
-I'm not sure I agree that you should just, well, just be selfish then. I do think it is worth encouraging and potentially rewarding people for doing good things, even if by your judgment they're not actually behaving in a moral way because they're not driven by empathy. 
+So is that kind of what you're saying? That if you do a moral act because, I don't know, you want to be known as a big philanthropist or you want people to thank you or you just think it'll make you feel good, but you don't really care about the people that are involved, then does that make you the guy who went to the temple and just made a big show of it, but didn't necessarily even really believe in God?
 
-I feel like there is so much need in the world and there is so much suffering that really, you know, from a sort of, I guess in a sense, from a moral standpoint even, if we as humans have empathy for other humans, then we would want to encourage as much activity that leads to good outcomes for those people or just, leads to good outcomes for humanity, even if they're not driven by the right motives, even if they're not actually driven by empathy. 
+**Zari**<br>
+I mean, I think the point here is that the guy who was quiet about his devotion, because there's no external, like, social benefit to what he's doing, it's sort of proof that he actually wants to do the devotions. Whereas it could be anything with the other guy, like maybe he does really want to, but he's also getting external reward from it, so it's a bit less believable. 
 
-And I guess the other thing I'd say is that it's pretty hard to actually work out what is driving people. I mean, to a very large extent, you're relying on them telling you what's motivating them, and if they're saying, ‘oh, well, I'm motivated by, you know, wanting to be nice to people or because I really care about these people’. I mean, sometimes you can tell that they don't really mean it; sometimes you can tell that it's not actually focused on genuine understanding and empathy of the person before them. 
+But I think that in any circumstance, you don't have to be loud about it, but like if you're doing something that you think is good, but it's not grounded in empathy, it's grounded in, you know, something else. Like if it's grounded in, say, reason, it's still not a moral act unless you have your foundation in empathy. 
 
-But on the other hand, it's also quite hard to understand exactly what is motivating people and whether it is a genuinely empathetic response or whether it is driven by some kind of sense that you want to have a good reputation or you want people to think well of you or you want to get some acknowledgement or reward for behaving in a particular way. 
+So yeah, I mean, I guess the question is, like, why are you doing this good thing for these other people if it's not because you care about the other people? I would question that because, yeah, like at that point, just be selfish.
 
-So I think there are a couple of difficulties in that judgment: firstly, I guess the question of the extent to which it's important that the outcome has actually delivered benefit to somebody who needed it. And then there's the question of how can you actually tell what's motivating someone?
+**Janaline**<br>
+Yeah, I mean, that's fair, but having said that, I guess I kind of think that it is worth encouraging good outcomes, even if the motivation of the person who's doing the good things is not driven by empathy. 
+
+And I agree, maybe you would say it's not a moral act, but I suppose it's about separating motivation and perhaps the judgment about whether that person is acting in a moral way from the outcome of what that person's done. So I suppose this does come back to the consequentialist idea that maybe it actually is worth doing stuff even if the motivations aren't really great, and even if you're not driven by empathy. 
+
+I don't know that I completely agree that if you have some sort of selfish motive or if you're careless about whether the people who are affected by your actions actually benefit from them, I don't know that I'd agree that you should just be selfish then. I do think it is kind of worth encouraging and potentially rewarding people for doing good things, even if by your judgment they're not actually behaving in a moral way. And I suppose it's because, firstly, there's so much need in the world and there's so much suffering that even from a moral standpoint, if we as humans have empathy for other humans, then presumably we want to encourage as many actions that help other humans as possible, even if the actors are not really people we approve of. 
+
+And I guess the other thing is it's pretty hard to work out what is actually driving people. I mean, you're sort of relying on them to tell you what's motivating them, and if they're saying, oh, I'm motivated by genuine empathy, like sometimes you can tell they don't really mean it, but sometimes you really can't. So I think it's kind of hard to make those judgments.
+
+**Zari**<br>
+Yeah, this kind of reminds me of an article I read in The Economist recently about effective altruism. And essentially it begins with the same sort of doctrine where it's like you want to maximise individual contribution to the reduction of suffering and they want to, like, incentivise that. But it's not a movement based in empathy. It's based in logic and reason and rationality and reason are the driving gospel for this movement and it's not constrained by empathy. So I suppose, yeah, like your point, I guess. 
+
+And even though it's not like widely known, it's helped optimise charity effectiveness models, meaning that there's, like, more equitable distribution and stuff. And followers of this movement, they, like, donate a portion of their incomes sometimes, I think. Some even donate their careers and, like, augment their finances for, like, donating more to charity. 
+
+This is like Peter Singer's movement where it's ‘you should be donating as much as you possibly can to reduce suffering’. But you're not grounded in your impact on these people. Like you don't see what actually happens to these people and you don't know what they need. 
+
+Empathy is about understanding, and if you don't understand what someone needs, then you can reason anything.
+
+**Janaline**<br>
+But why is that a bad thing if the reason is taking you to a place that's actually having good outcomes for people?
+
+**Zari**<br>
+Well, does it have good outcomes for people? 
+
+Like, followers of effective altruism, they push the logical limits and they fall into these extreme utilitarian models where like the lives of shrimp or insects simply due to, like, their great numbers should take precedence over human lives. How much empathy can you have for a shrimp?
+
+**Janaline**<br>
+Because there are more prawns than people in the world?
+
+**Zari**<br>
+Yeah, yeah, and they're like, oh, I don't know, it's crazy. But then more importantly, effective altruists are known to make long-termist arguments, so they're like more concerned with the well-being of future generations rather than people suffering on Earth today. You obviously can't have empathy for people years into the future. You can have empathy for people on Earth right now, and this is where it's like a slippery slope. 
+
+When you're not grounded in empathy, when you allow this cold rationality and reason - the people doing this, they're all humans, and human beings are not God. Like, like you can't play God like this, and you can't optimise amounts of suffering centuries into the future. Like, no one can do that. 
+
+You can't optimise suffering now. All you can do is have empathy and try and act within that. I think that is just the best way, because you're grounded. 
+
+Empathy is so vital to morality because as soon as it starts becoming, like, counterproductive to the original idea, you see the suffering and you see the problems that it creates, and then you will, you will not be able to continue.
 
 **Yassine**<br>
-What about the idea that morality is religiously determined? There are people who genuinely believe that, for example, forcing gay people to be straight is a moral act because same-sex attraction is sinful. If you're forcing someone into doing something that they feel is fundamentally unnatural to them, is that moral? And where does empathy lie there? Is it okay to cause suffering if you genuinely believe it will save someone from eternal damnation? 
+What about the idea that morality is religiously determined? There are people who genuinely believe that, for example, forcing gay people to be straight is a moral act because same-sex attraction is sinful. 
+
+If you're forcing someone into doing something that they feel is fundamentally unnatural to them, is that moral? And where does empathy lie there? Is it okay to cause suffering if you genuinely believe it will save someone from eternal damnation?
 
 **Zari**<br>
-So basically, I think in the circumstance, these people who genuinely, like, want to help people and their intention is good and pure, that is far more moral - like they are still a moral agent and that is what morality is. So like, even if they are causing harm or suffering in the world, it doesn't matter because, well, it does matter, but it doesn't negate the fact that they are acting morally.
+I hear this argument a lot. I feel like morality, we need to be able to separate it from good doing in that not every moral agent will have the same morals. 
+
+So you might disagree with another moral agent, but if they truly believe that that will save someone and their behavior is a direct result of empathy, it still becomes a moral act. 
+
+However, in terms of religion as a moral framework, unless you truly believe in every one of those rules, requirements, doctrines that is set out in whatever religion it is, it's so dubious. It's really important to always question any moral guideline and theory so that you're able to then, like, justify with belief and conviction every maxim behind an act that you take.
 
 **Janaline**<br>
-Okay, so it's actually not about the outcome. Morality for you is actually all about the intention. So it is actually possible to cause harm but still be committing a moral act if you genuinely believe that what you are doing is for the good of the person you're causing harm to. Is that kind of what you're saying?
+Are you kind of suggesting that if you include empathy then potentially you will see that someone's genuinely suffering from your actions? And if you are willing to question the rules, then you might change your behavior. Is that the idea?
 
 **Zari**<br>
-Yes, because think about it, like they are acting in accordance to their morals. They are acting from their maxims and they believe in every single action they take. So they're behaving morally. 
+Well, yeah, I mean, that is, I guess, the crux of my argument that empathy and morality have to be intertwined because if you simply take moral guidelines blindly and like societal expectations blindly. You know, those can change at any moment. 
 
-But I think that if you really do feel empathy for people - empathy is about understanding fundamentally, and if you have empathy for someone, you strive to understand the world from their perspective. Therefore, someone acting morally is a lot more likely to act in the best interests of a person. 
+And we see this a lot in tyrannical regimes where they will slowly try and, like, get the population to a place where no one can dissent. And if before then there are people who question the societal guidelines being pushed upon them, then a tyrannical regime won't be able to prosper.
 
-**Janaline**<br>
-And not cause harm? 
-
-**Zari**<br>
-And not cause harm. 
-
-But then obviously there are people who are super religious and they follow those morals completely. But honestly, I don't think religion is very moral unless you truly, truly believe with your whole heart and soul every single part of that religion. I think that blind following of rules is not what morality is about. 
-
-My point is you have to believe completely and fully in every action that you take. You have to be able to justify it to the ends of the earth. And that is what morality is about. Like you have to be able to justify every action you take morally, and you have to believe in it. 
-
-So I don't think that morality is following these rules, like, for no reason other than you've been told to. Like, I think you should be able to logically justify everything that you do. 
-
-**Janaline**<br>
-So if you include the element of empathy, if you can see that someone is genuinely suffering, then presumably you question the rules? Is that what you're suggesting? 
-
-**Zari**<br>
-Yeah, well, you should question everything. Like, you should not be taking anything blindly. Like, the point of morality and the point of being a moral agent, like the word agent implies that you have agency. So a moral agent needs to seek out information and come to their own conclusions, and that's what morality is about. 
-
-I don't know if I would say it's okay to cause suffering if you genuinely believe it will save someone, but if you truly believe that with your whole entire heart and soul and you're acting with empathy, then yeah, you're a moral agent. 
-
-**Janaline**<br>
-That's really interesting because it does sort of separate morality from good outcomes, which I think is actually a very fair thing to argue because they are quite different things. 
+It's so fundamentally important that you're able to question external rules from a place of internal discipline. 
 
 **Yassine**<br>
-What about the idea that a good act is one which just makes someone else happy? Is that moral if, for example, you are making them happy by helping them to do something that will harm them, like giving heroin to an addict, or encouraging an alcoholic to drink at a party? And where does empathy lie there? 
+What about the idea that a good act is one which just makes someone else happy? 
+
+Is that moral if, for example, you're making them happy by helping them to do something that will harm them, like giving heroin to an addict or encouraging an alcoholic to drink at a party, and where does empathy lie there?
 
 **Zari**<br>
-Again, the point of empathy is understanding. So if you're completely understanding of someone and you understand what it is that they truly want or what would be in their best interest, then you're going to act in accordance to that. 
+I mean, yeah, again, like if you really acted from a place of empathy, well then I suppose so, but like empathy requires understanding or a consistent kind of like never-ending attempt to understand someone and understand the world from their perspective. So if you understand someone, then you understand what it is they truly want or like, what would be in their best interest, and you're going to act in accordance to that. 
 
-So the idea of making someone happy through short-term gratifications, like giving heroin to an addict, that's not something that a true moral agent would do unless they really truly believe that that is what's going to help them. 
+So the idea of making someone happy through short-term gratification, like giving heroin to an addict, it's not something that a true moral agent would do unless they really truly believe that that is what is going to help them. 
 
-It also depends, like I often encourage my friends to drink because I'm like, you'll just have fun, and I like seeing people have fun. But yeah, I mean, like, obviously there's context. 
+I don't think that it's helpful to have these, like, hard and fast rules. Never give heroin to an addict or never encourage an alcoholic to drink. I mean, like, those are pretty good rules, but you can't ground yourself in external rules because everything, everything is contextual, and human beings are so different. Every single human being, they have different circumstances, different makeups. It's really important to be able to adapt to contextual…
 
 **Janaline**<br>
-So let me interrupt you there. If one of your friends is an alcoholic, or if one of your friends looks like they're developing an alcohol dependence in an unhealthy way, would you still be encouraging them to drink at a party? 
+So would you encourage one of your friends to drink, to have another drink if they're already drunk?
 
 **Zari**<br>
-Well, if they were developing alcoholic tendencies, then they probably wouldn't need any encouragement, I'm guessing. If you care about someone truly, then you just know, like you just know when things are bad and what to do. 
+Yeah, I mean, like, well, exactly, like, it's so contextual, like, one of my friends I definitely would, but like another one of my friends maybe not, but it's like, it is so contextual. And when you come from a place of empathy, you are understanding, and that understanding helps you to make decisions in that moment. 
+
+What a lot of moral philosophy gets wrong is that it's reasonable to have these rules and doctrines with no exceptions. Like how Kant was like: ‘oh, I wouldn't lie to the murderer coming to kill my friend at my house’. It's just ridiculous. I mean, like, you have to be able to adapt to context, and in the same way, you have to be grounded in empathy.
 
 **Janaline**<br>
-So would you keep encouraging someone to drink if they were already drunk? 
+Yeah, I mean, I guess there are people who feel that the way that they manifest their empathy is just to do what people want. I mean, it's a bit of a feature of, I don't know, parents who just give their kids what they ask for because they don't want to see them crying.
 
 **Zari**<br>
-No, it depends, like there's so many context clues. Empathy is about understanding, and you can't understand an - like a hypothetical. So like it really honestly depends. Like for one of my friends, I'd be like, yeah, I know you can handle more and I know that you'll be fine and I know that you'll regret it if you don't. 
-
-For another person, it's like, yeah, you are throwing up, so let's maybe stop. So it's like obviously there are context clues. 
-
-I think this is a bad question. What do you mean? The idea that a good act is one which just makes someone else happy, why would anyone think that?
+That is lazy as a concept, but also it is, more importantly, not grounded in empathy because no kid wants that for the rest of their lives, you know what I mean? Like, when you have a child, you have a responsibility to their whole lives, and you are shaping them into, like, an adult. Presumably they're going to live to adulthood. So you're shaping them into an adult, and if you're just giving them everything they want, you don't actually understand that child's needs or wants.
 
 **Janaline**<br>
-Well, I think there are people who feel that the way to manifest their empathy is actually just to do what people want. I guess this is a bit of a feature of, for example, I don't know, parents who just give their kids anything they ask for because they don't want them to cry.
+What they're specifically asking for at this moment and look at a broader context at what is actually in their best interests - I suppose you want to maybe look at what their future self might want as well as what their current self is telling you they want.
 
 **Zari**<br>
-Yeah, but that's lazy. That's lazy, and come on, like, you don't really believe in that.
+Yeah, I mean, that's particularly true for parents. I think in terms of everyone else, it can become a bit of a question on autonomy, but yeah, again, there's context clues and like empathy, and you can always ask someone.
 
 **Janaline**<br>
-I certainly don't. You probably realise.
-
-**Zari**<br>
-But like people who do that, who have like the spoiled kids, it's like you don't really believe that like that is the best thing for your kid. 
-
-If you really empathized with your child and understood them, you would want what is best for them in the long term, and like you look at their life as a whole and you're responsible for it. So it's like that doesn't make any sense to me. That's pure laziness.
+Yeah, well, that's fair.
 
 **Janaline**<br>
-No, that's fair. I don't know whether I should feel criticized or vindicated by that. 
+So I suppose it's like identifying the border between being a good friend and saying what you think is actually in the best interests of your friend, and then if your friend chooses not to take the advice, well, maybe you can't force your friend to do it, and trying to insist on it might damage the friendship. 
 
-No, look, I think that's fair, but I mean, there are people who would, I guess it's this idea that there's this distinction between being nice and being kind. So the idea that giving someone something they want is sort of being nice to them, but if you're actually being kind to them, you would actually look beyond just what they're specifically asking for at this moment and look in a broader context at what is actually in their best interests. I guess what their future self might also want in a way.
+So I suppose you're making a judgment as to, for example, if your friend is about to get into a car completely plastered and you think they might kill themselves, you might actually make a bit more of an effort into stopping them than if, for example, they're just a little bit tipsy and going in for another drink.
 
 **Zari**<br>
-Yeah, but like what context are you doing this in? Like people also have to have their agency. If someone wants to like go crazy and like drink an insane amount, I don't know, you probably wouldn't encourage that, but it's like you can't - I don't really agree with like stopping someone's what they really want to do.
+Yeah, exactly. Empathy is, again, based in understanding, and you try to understand the people that you love, so you'll just know in the moment. Yeah, you just have that knowledge and you have the context clues, so it's easy. Well, it's not easy, but...
 
 **Janaline**<br>
-It's kind of like identifying that border between being a good friend and saying what you think is in the best interest of your friend, and if your friend chooses not to take your advice, well, you can't force your friend to do it, and trying to insist on it is actually, you know, quite likely to damage the friendship. 
-
-So I suppose it's about being able to make that judgment on the spot as to if your friend is about to get into a car completely plastered and you think they're going to kill themselves, you might try to stop them. You might put a bit more effort into trying to stop them than if they're just a little bit tipsy and going in for another drink.
+Yeah, I guess I'm not as confident as you that people always understand and know to that extent. I think a lot of people are quite misguided in those things.
 
 **Zari**<br>
-Yeah, but like that is what empathy is. Like empathy is understanding, and you understand the people that you love, hopefully. So, like, you will just know.
-
-**Janaline**<br>
-I suppose I'm not as confident as you that people always understand and know to that extent. I mean, I think a lot of people are quite misguided in a lot of things, and
-
-**Zari**<br>
-That's because people don't listen. Empathy, like, you have to listen to your friends, you have to, like, genuinely see them for who they are and like - if you try, you will know someone and then you will know what to do in that situation, you know, like give short-term gratifications where you can but like obviously there's you just know, it's obvious.
+Yeah, but that's because people don't listen. Like, with empathy, you have to listen to your friends. You have to genuinely see them for who they are, and if you do try, you'll be able to see someone, understand them. I mean, it really, it just takes effort. It honestly does. Like, it just takes hard work and effort, but it's possible.
 
 **Yassine**<br>
-So just to summarize this into the last few questions, who gets to decide what actually is a moral act? Because some people really believe that being gay will destroy your soul and so making you suffer now is worth saving you from eternal damnation. 
+So just to summarise this into the last few questions, who gets to decide what actually is a moral act? 
 
-And what about people who try to get other people off their drug addictions or smoking or alcoholism because it's bad for their health? Are they better than the people trying to do gay conversion therapy? 
+Because some people really believe that being gay will destroy your soul, and so making you suffer now is worth saving you from eternal damnation. And what about people who try to get other people off their drug addictions or smoking or alcoholism because it's bad for their health. Are they better than the people trying to do gay conversion therapy?
 
 **Zari**<br>
-Well, you decide what is actually a moral act, but I think it just matters that it is driven by your empathy for other people and that it is something you really truly believe in and that you can justify it logically. 
+I think that, yeah, like your active empathy should decide the moral acts that you take, which is like what I was talking about earlier, where you just, like, continuously try and deepen your understanding of a person. 
+
+Empathy as an emotional response makes you do the moral thing when there's no material benefit to you, and it's like not tied to cultural or social practices. So it's like a foundation from which you can like dissent to popular belief if you need to, and like that's a place where you can take your actions from.
 
 **Janaline**<br>
-So do you reckon empathy is actually the core of morality? So it's not just that it's essential to have empathy to commit a moral act, but it's actually the core component of morality. 
-
-Because you also said that if you genuinely believe that what you're doing is the right thing and you genuinely do it with the best interest of the person concerned at heart and you genuinely think this is going to be good for them, then even if you end up causing that person harm, that is still a moral act because of your motivation and your fundamental empathy. I mean, is that kind of what you're saying? 
-
-So empathy is not just an essential part of morality, it's actually the core component. 
+So you would say empathy is not just an essential part of morality, it's actually the core component.
 
 **Zari**<br>
-Yeah, like empathy is just our like built-in morality, basically. 
-
-**Janaline**<br>
-Okay, can you elaborate on that? 
-
-**Zari**<br>
-Well, humans are born with the ability to empathize with other people, but also like animals. Like we basically have the ability to humanize and empathize with everything, which is really good for our survival because it means that it's hard for us to try and kill each other. We have to first dehumanize the other person. 
+Yeah, like humans are kind of designed to have this ability to empathise with other people. So yeah, we have this ability to humanise and empathise with everything, which is really good for our survival because it means that it's quite difficult for us to get to the point of killing another human being because, we'd have to first dehumanise the other person, and that's like a mental process.
 
 **Janaline**<br>
 And yet humans have been killing each other for as long as humans have existed.
 
 **Zari**<br>
-No, yeah, well, there's always dehumanization, but I think that's the point of empathy is that everybody gets the best life that they can.
+Well, yeah, but it's very difficult to get to that point. Like, you have to be driven past the point of, like, species preservation.
 
 **Janaline**<br>
-Yeah, although, I mean, people also kill people who are very close to them. People literally kill people that they love.
+Although people have also killed people who are very close to them. Like, people literally kill people that they love.
 
 **Zari**<br>
-Yeah, but then they don't, they don't have empathy. Like, I don't understand that. It doesn't make any sense to me.
+Yeah, I think generally when that happens, it's because they don't have that empathy for the person that they love. Like, in terms of all those, like, husbands who, like, kill their wives and their children, it's like, come on, you don't really love her. Like, you just are mad because you, your property is acting up.
 
 **Janaline**<br>
-Yeah, I mean, look, I've got to say I struggle with that as well, but it is a sufficiently common phenomenon in the human race that I would have to say it's not an aberration. It's actually quite...
+Yeah, I mean, I do also struggle with that. I would also say that it's sufficiently common in the human race that I'd have to say it's not an aberration.
+
+And there is an element of selfishness in that instance, but, you know, I mean, for example, there was an awful story about some kids in rural China where I think there were like 4 or 5 kids who had basically been abandoned by their parents who had to go off and work in the city, and the oldest kid just completely lost hope and ended up killing their siblings and then themselves to just get away from this awful life because they had no hope and they could see no prospect of anything but a lifetime of suffering.
 
 **Zari**<br>
-I think that's ridiculous. People are like, oh, he's like, but he loved her. No, he didn't. He didn't love you if he killed you. It doesn't make any sense. Literally illogical.
+Yeah, well, like, in terms of that, obviously they're children, so they're not fully developed in their abilities to judge a situation, but I suppose, yeah, like, that's the good thing about empathy is that it's not actually grounded to any of these rules, like don't kill people, don't ever do this. 
+
+It's like empathy is very contextual, and that's what I mean. Like sometimes there are situations where you're acting from a place of empathy, and that becomes a moral act to kill someone.
 
 **Janaline**<br>
-Yeah, I...
+So it is actually possible for a human to commit the ultimate act of harm against another human without necessarily dehumanising them and from a place of empathy.
 
 **Zari**<br>
-No, in all of these things, it's - killing someone is selfish. It's so selfish to deprive another person of life. Like, who do you think you are?
+Well, yeah, that's, I suppose, the beauty of being grounded in empathy is that it's not these guidelines of hard and fast rules. You just have to be able to justify it, like every act you take morally through empathy.
 
 **Janaline**<br>
-Yeah, no, I would agree with that. I think there is an element of selfishness in all of this, but there are, I don't know, that awful story of those kids in rural China where there were, what, four or five kids who'd been abandoned basically by their parents who went off to work in the city. And the oldest kid just completely lost hope and ended up killing their siblings and then themselves to just get away from this awful life because they had no hope and they could see no prospect of anything but a lifetime of suffering.
+Yeah, I mean, look, I think I would agree with that, and clearly that situation was a terrible, terrible extremity. I do think, though, that things are not quite so clear cut. I mean, people are very complex, and even without the complications of mental illness or whatever else drives people to kill people that they love or harm people that they love. 
+
+Just for example, even in a not super extreme circumstance like those children in rural China, you might be driven to kill someone that you love, not because you're trying to exert power over them or because you hate them or you want to get them out of the way, but maybe you can see it's actually something they want and that their suffering in life is such that you just want to help them end it. 
+
+And I'm thinking particularly of voluntary assisted dying, where, you know, there are people who have literally put themselves at risk of being charged with murder to deliver death to their loved ones because they were in so much pain and because they had no chance of recovery and because they wanted them to be able to die in a manner of their choosing and with some sort of dignity. Now, obviously, voluntary assisted dying is now legal in every part of Australia, and I think that's very good and does have clear guidelines so that you can't actually murder someone under the pretext of delivering voluntary assisted dying. 
+
+But I guess we also need to consider our definition of harm because what actually is harm? I mean, generally speaking, you'd say that delivering death to someone, depriving them of life, was the most harmful thing you could do to someone because there's no coming back, there's no recovery. But on the other hand, you know, in the case of a terminal illness with awful suffering, then there's no recovery from that either, and maybe we need to consider whether that is actually harm if it comes from a place of deep empathy and love. So I guess what I'm saying is that I think there's a huge complexity in human nature.
 
 **Zari**<br>
-Yeah, well that's like he's still acting with empathy though. Like yeah, obviously that's an extreme circumstance. Yeah, he understands the people he loves.
+Yeah, and because of that human complexity, we can't just live by rules or guidelines. Like, we have to be acting from a place of fluidity, and, like, empathy is very good in like context, you know what I mean?
 
 **Janaline**<br>
-So it is possible to kill someone that you love.
-
-**Zari**<br>
-Yeah, you just have to be able to justify it, but you have to have empathy is like the core of it, but I don't think that was necessarily a moral act.
-
-**Janaline**<br>
-I'm not arguing it was a moral act. I think what I'm arguing is that it is possible for a human to commit the ultimate act of harm against another human, as in deprive them of their life, without necessarily dehumanizing them.
-
-**Zari**<br>
-Oh, yeah, sure.
-
-**Janaline**<br>
-I think it is actually possible for a person to do that from a place where they genuinely believe it's because they love that person, whether that is, you know, I mean, I'm not, I'm not suggesting, I'm not suggesting it's a good thing to do.
-
-**Zari**<br>
-No, I know, but it is, it's really hard to do that without dehumanization. Like, obviously you have to get to like really extreme circumstances, which is what that was.
-
-**Janaline**<br>
-Yes, I would agree with that. That is definitely a terrible, terrible extremity.
- 
-**Zari**<br>
-And that’s because of empathy.
- 
-**Janaline**<br>
-No, no, I would agree with that. 
-
-Yeah, I'm not, I agree with you that empathy is an important part of morality. I don't agree with the kind of consequentialist view that if it has a good outcome, that makes it a moral act. I think it's good to have good outcomes, but that doesn't necessarily make it a moral act. 
-
-I agree with you that agency is really important and intention is really important, and a really key component of that intention is empathy, but I'm not, I feel like it's not quite so clear cut. I really feel like people are very, very complex, and it is possible, even without the complications of mental illness or whatever else drives people to kill people that they love or harm people that they love. 
-
-I mean, this is a big thing in the whole voluntary assisted dying debate, where a number of people, before it became legal in most parts of Australia, would literally put themselves at risk of murder charges to deliver death to their loved ones because they were in so much pain, because they had no chance of recovery, because they wanted them to be able to die in a manner of their choosing and with some sort of dignity. 
-
-So I think it is actually possible for people - like it's not just in a super extreme circumstance like those kids in rural China, where you might be driven to kill someone that you love, not because you're trying to exert power over them or because you hate them or you want to get them out of the way, but just because you can see that it is actually something that they want and that, you know, their suffering in life is such that you just want to help them to end it. 
-
-So I think we also need to consider our definition of harm, right? Because what is harm? Generally speaking, you would say that delivering death to someone, depriving them of life, was the most harmful thing you could do to someone because there's no coming back from that. There's no recovery. 
-
-But on the other hand, it's also possible that in some circumstances, delivering death to someone for whom there is no recovery anyway because they have a terminal illness, because they are in such awful suffering that death is potentially even a relief. I think we need to consider whether that is actually harm because maybe it's not and maybe actually that act comes from a place of deep empathy and love. 
-
-I think there is still a massive complexity in human nature and human responses to different things that makes it very difficult, I think, to judge whether something was actually driven by empathy and morality or whether something was not. 
-
-I don't know. I guess the point of this discussion is not necessarily to come out with, like, a definitive answer. I think the point of this discussion is to just do exactly what we've done, just talk through what the issues are and try to get a better understanding of what these concepts actually mean and think a little bit harder about how we judge people, I suppose.
+Yeah, and look, I mean, I guess part of the point of this discussion is not necessarily to come out with some sort of definitive answer or to come up with the solution of how you judge empathy and morality. And I guess that's also what you're saying, that hard and fast rules don't really work when you're dealing with something as complex and amorphous and changeable as human nature and human motivations. So I suppose, from my point of view, the point of this discussion is really just to do exactly what we've done, which is to talk through what the issues are and try to get a better understanding of what these concepts actually mean, and maybe think a little bit harder about how we judge people.
 
 **Yassine**<br>
 That was a pretty comprehensive discussion. Does anyone have any final thoughts?
 
 **Zari**<br>
-Empathy is not merely a part of morality, but it frames and underpins the entire concept. So it might be about helping others, but it's also about an innate desire to do so. I think the most convincing point as to why morality requires empathy is that if your morality is grounded outside of empathy and, like, outside of your internal self, then it's dependent on the society around you and society values can change at any moment and very often change, in fact are changing all the time. 
+To conclude, I suppose you could say that, like, I would argue that empathy is not just a part of morality, but it, like, kind of frames and underpins the entire concept. So morality might be about helping others, but it's also fundamentally about an innate desire to do so. 
 
-So it's important to have empathy embedded in your morality to be able to stand up to mass injustices. 
+And yeah, like consequentialist thinking, like the example we gave of, like, effective altruism, where it's, like, centered around rationality and reason instead, it can obviously lead to some pretty bad outcomes, even counterproductive to the original idea. 
 
-**Janaline**<br>
-So it's not just empathy being part of morality, but it's also the vehicle that enables you to make change, right? 
-
-**Zari**<br>
-Yeah, exactly. I mean, like, if you have empathy driving your morality, then that is the only thing that is going to get you to stand up to your peers, because again, it's a very evolutionary desire to just go along with what everyone else is doing and like just not speak up. And obviously it's very dangerous to speak up, but that is the only thing that will get you to speak up is empathy and having your morality grounded in empathy.
+And then, yeah, like, I suppose changing society values and environment requires a grounding in an emotional internal compass to allow you to, like, stand up to your peers if you need to.
 
 **Janaline**<br>
-Yeah, I think that's a very important point because, I mean, I think as we've seen across the sweep of human history, it is actually important from time to time for people to stand up and do the dangerous thing and not just do the easy thing of going along with things that cause harm and injustice to others or to themselves, but actually to stand up and fight against it and try to change society. 
-
-And I think empathy is a very strong driver of the kind of morality that gives you the courage to do that because it is very dangerous. I mean, people literally been tortured and killed for doing those things and brought immense suffering on themselves and their families in order to avert suffering or injustice towards other people. So, yeah, I think I would agree with that. 
-
-I'm struggling a little bit with the idea of empathy being the critical part of morality, including potentially leading to causing harm to someone because you just so strongly and genuinely believe that it's good for them. But I suppose, as you say, I mean, if you genuinely have empathy for that person, then you will see their suffering and you will see that actually what you're doing is not good for them, but it is actually harmful. 
+So it's not just about empathy being part of morality, but it's also the vehicle that enables you to make change in society.
 
 **Zari**<br>
-That's because you associate morality with goodness and you're not necessarily going to agree with other people's morals, but it doesn't mean that they're not behaving morally.
+Yeah, exactly. Like, your conscience is a pretty strong driving force for making yourself an outlier, which is pretty difficult to do evolutionarily.
 
 **Janaline**<br>
-Yeah, no, I think that's a very valid point. I think it is probably important to separate all of these concepts and be very clear about what we're talking about: that morality isn't necessarily associated with good outcomes, although generally I think we would do that.
-
-So I guess if I were to recap this conversation, I would have to say we're dealing with quite a few different concepts here. So there's the concept of morality, which is not identical to the concept of goodness, although they do overlap quite a lot. 
-
-So it is actually possible to do something with a good outcome, but not be moral because you're not doing it for the right reasons. But similarly, it is also possible to act morally but actually deliver a bad outcome because you genuinely believe that what you are doing is in the best interests of the person who is being affected by it, but that person may not see it in the same way. And I suppose one of the arguments is that if you have sufficient empathy and you really understand that person, you probably wouldn't do that because it's causing them suffering. 
-
-But I think the other thing that we need to think about is what actually is a good outcome and what actually is harm. Because I think, for example, as we discussed in the case of voluntary assisted dying, doing something that is generally associated with harming someone, as in depriving them of their life, is not necessarily in every circumstance harming them. Because if they are suffering so much and if they genuinely have no prospects of recovery and they are in such a hopeless situation. 
-
-Or potentially in the case of those poor children in China where the eldest child just really saw no hope and was utterly despairing, then maybe the moral act is actually to deprive someone of their life. Maybe actually that is not harming them. Maybe that is actually genuinely doing something that is in their interests. I mean, I think in the case of that eldest child killing their siblings, it's probably a little bit more arguable because it's not at all clear that the siblings were in a position to have an opinion about it. 
-
-I think it is much clearer in the case of voluntary assisted dying, where somebody is suffering from a terrible illness and is in awful pain or feels that they have no dignity left, and so therefore it is better to bring forward the inevitable and deprive them of life. 
-
-So I guess there are three different things that we need to consider here, and morality kind of sits in the middle of them. So there's harm, there's what is a good outcome and what is not a good outcome, and then there's the question of morality and how empathy fits in with that. 
+Can you elaborate on that?
 
 **Zari**<br>
-I think at the core of it, being a moral person requires work, and if you want to be a moral person, it's very important that you think about what you actually believe in, and you are open to new ideas about morality and you are always able to justify the actions you take in the world.
+Oh, like in terms of just because we're like pack animals, so usually, like, if you stand up to the group, you're potentially putting yourself at risk of being abandoned and therefore basically dead. 
+
+But yeah, like your conscience is a really good one to make you stand up anyway and overcome that sort of barrier.
+
+**Janaline**<br>
+I think that's actually a really important point because I think we've seen across the sweep of human history that it's actually quite important from time to time for people to stand up and do the dangerous thing and not just do the easy thing of going along with things that cause harm and injustice to others or even to themselves, but actually to stand up and fight against it and try to change society. 
+
+And I guess this is what your point about tyrannical regimes is about, that they get away with tyranny because they're really counting on people leaning into their evolutionary desire not to be abandoned by the group. 
+
+And I think empathy is a very strong driver of that kind of morality because it is really dangerous and it does require an incredible amount of courage. People throughout history have literally been tortured and killed for doing those things, standing up against tyranny and have brought immense suffering on themselves and their families in order to avert suffering or injustice towards other people. 
+
+I do think I'm struggling a little bit with the idea of empathy being the critical part of morality, including potentially leading to causing harm to someone because you just so strongly and genuinely believe that it's good for them. But I guess, as you say, if you genuinely have empathy for that person, then maybe you'll see their suffering and you'll understand that what you're doing is not good for them, but actually harmful.
+
+**Zari**<br>
+Yeah, I mean, I think also there's, like, a question of autonomy here. Like, I think everybody wants freedom and craves freedom, and like, if you're taking away someone's autonomy, that is a harm against them that you would see if you empathised with them.
+
+**Janaline**<br>
+Yeah, and look, I think that is a very valid point. I think you're right. We probably do need to just separate all of these concepts and be clear about what we're talking about, that morality doesn't necessarily lead to good outcomes, although generally I think we would associate morality with good outcomes. And that it's actually possible to do something that has a good outcome, but it's not moral because motivation is important to morality, and if you're not doing it for the right reasons, it's actually not moral. 
+
+But similarly, maybe you can act morally, but actually deliver a bad outcome because you genuinely believe that what you're doing is in the best interests of the person who's being affected by it, even if that person doesn't necessarily see it in the same way. 
+
+And that's not necessarily just about, I guess, you imposing your will on someone and just deciding that you know better than them. I mean, sometimes genuinely somebody is actually doing something that is harming themselves, and maybe they do need, well, maybe their future self would like to have some intervention now to stop them from continuing to harm themselves. 
+
+But I guess that comes back to your point about context and the argument that if you have sufficient empathy and you really understand that person, you would make that judgment about what is really most important.
+
+**Zari**<br>
+Yeah, I mean, like the ideal moral agent will be always questioning his or her own maxims and like being able to justify every one of those, and that's like quite a lot of work because alongside that you need to be deepening your empathy to a person. 
+
+So I think the whole point of it is that, you know, like you have to be humble. Human beings aren't God. Like you can't decide and control someone else's life for them. So yeah, like importantly, empathy needs to coexist with autonomy.
+
+**Janaline**<br>
+Yeah, so I guess it is actually about defining better what we're really talking about, that morality is not necessarily the same as a good outcome, that perhaps we need to look at how we define things like harm and how we make judgments about what is a good outcome and not - what is not a good outcome. And then there's the question of how does morality and empathy fit in with that? 
+
+And I think your basic point is really that the key is empathy and understanding, and understanding a context as well as the person that you're dealing with.
+
+**Zari**<br>
+Yeah, I agree. I think at the core of it, being a moral person requires work. So if you are trying to be a moral person, it's very important that you think about what you actually believe in and that you're open to new ideas about morality and you're always able to justify the actions you take in the world.
 
 **Yassine**<br>
-That was another episode of Why Can't They Just? The theme music for this podcast is Insurrection by Pierre Chrétien, performed by the Soul Jazz Orchestra, courtesy of Do Right Music Inc. 
+That was another episode of Why Can't They Just. The theme music for this podcast is Insurrection by Pierre Chrétien, performed by the Soul Jazz Orchestra, courtesy of Do Right Music Inc.
 
 **Janaline**<br>
-You can also hear us on Canberra Community Radio, 2XXFM 98.3 on Tuesdays between 6 and 7 or via 2XXFM.org.au.
+You can also hear us on Canberra Community Radio 2XX FM 98.3 on Tuesdays between 6 and 7 or via 2XXFM.org.au.
 
 If you like our work, consider supporting us on Patreon via our website whycanttheyjust.com.au.
 
@@ -364,4 +343,4 @@ If you like our work, consider supporting us on Patreon via our website whycantt
 I'm Yassine Andrews.
 
 **Janaline**<br>
-I'm Janaline Oh, and this is Why Can't They Just.
+I'm Janaline Oh, and this is Why Can't They Just?
