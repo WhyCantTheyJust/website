@@ -1,5 +1,5 @@
 +++
-date = '2026-12-30'
+date = '2026-12-23'
 episode = "SS26-02"
 slug = "empathy and policy"
 aliases = ["/SS26-02"]
